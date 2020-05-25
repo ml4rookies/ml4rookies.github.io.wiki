@@ -28,8 +28,8 @@ Regarding the landing page, after reviewing the different options, Jekyll, DocZ 
 
 FastPages integrates different document format, and then you can deploy
 
-  * [AI] Prepare a short presentation to the core team: technology, platform, content and processes.
-  * [AI] Release the 0.1 based on the current content.
+  * [AI](https://github.com/ml4rookies/ml4rookies.github.io/projects/1#card-38865727) Prepare a short presentation to the core team: technology, platform, content and processes.
+  * [AI](https://github.com/ml4rookies/ml4rookies.github.io/projects/1#card-38865777) Release the 0.1 based on the current content.
 
 ### May 25th 2020 - KickOff OpenEdX
 
@@ -57,6 +57,6 @@ In any case, we can just star producing the content, deploying in a mock-up plat
 
 In order to follow up, these are the action items:
 
-  * [AI] Prepare a short presentation to the core team: technology, platform, content and processes. 
-  * [AI] Create a didactical guidelines for content based on OpenedX 
-  * [AI] Develop a proof of content, integrating the ML content 0.1.
+  * [AI](https://github.com/ml4rookies/ml4rookies.github.io/projects/1#card-38865829) Prepare a short presentation to the core team: technology, platform, content and processes. 
+  * [AI](https://github.com/ml4rookies/ml4rookies.github.io/projects/1#card-38865858) Create a didactical guidelines for content based on OpenedX 
+  * [AI](https://github.com/ml4rookies/ml4rookies.github.io/projects/1#card-38865930) Develop a proof of content, integrating the ML content 0.1.
