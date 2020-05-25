@@ -1,8 +1,8 @@
 This wiki contains discussion documents about landing page and outcome platform.
 
 ## Contents
-* [[FastPages - KickOff|#may-25th-2020---kickoff-fastpages]]
-* [[OpenEdX - KickOff |#may-25th-2020---kickoff-openedx]]
+* [[FastPages - KickOff|https://github.com/ml4rookies/ml4rookies.github.io/wiki#may-25th-2020---kickoff-fastpages]]
+* [[OpenEdX - KickOff|https://github.com/ml4rookies/ml4rookies.github.io/wiki#may-25th-2020---kickoff-openedx]]
 
 ## Meetings
 
