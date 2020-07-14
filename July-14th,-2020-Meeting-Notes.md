@@ -1,4 +1,4 @@
-### May 25th 2020 - KickOff FastPages
+### July 14th 2020 - Kickoff EdX contributions
 
 #### Attendees
 
